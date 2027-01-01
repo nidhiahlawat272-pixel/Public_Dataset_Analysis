@@ -1,0 +1,26 @@
+
+PUBLIC DATASET ANALYSIS REPORT
+
+Dataset: GSE42568
+Source: NCBI GEO
+
+Dataset Information:
+Rows: 54675
+Columns: 122
+
+Sample Information:
+Breast cancer samples: 104
+Normal breast samples: 17
+Total samples: 121
+
+Analysis Performed:
+1. Dataset downloaded and loaded.
+2. Sample information examined.
+3. Average gene expression calculated.
+4. Top 10 highly expressed genes identified.
+5. Gene expression graph generated.
+
+Conclusion:
+The public gene expression dataset was successfully
+loaded and analyzed using Python.
+
